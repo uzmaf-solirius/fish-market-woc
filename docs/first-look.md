@@ -1,0 +1,4 @@
+- `Order date` in different formats, some missing HH:MM
+- row 65: WALK-IN instead of Walk-in
+- row 9: SARDINES instead of Sardines
+- row 13: wrong phone number format
