@@ -1,0 +1,14 @@
+{
+  "batch_id": "302569f2-af90-4038-be4f-774a5a454493",
+  "ingest_date": "2026-12-23",
+  "start_time": "2026-12-23T14:32:46.366722",
+  "records_per_source": {
+    "fish": 1,
+    "prices": 1,
+    "reviews": 0
+  },
+  "total_retries": 0,
+  "status": "SUCCESS",
+  "end_time": "2026-12-23T14:32:47.548200",
+  "duration_seconds": 1.181478
+}
