@@ -4,3 +4,17 @@
 - Decision: AWS
 - Why: Current client uses AWS
 - Consequences: 
+
+### 002. SCD choices
+- Date: 2026-12-22
+- Options: SCD Type 1, SCD Type 2
+- Decision:
+    - Type 2 SCD:
+        - fish prices
+        - msc_certified
+    - Type 1 SCD:
+        - Delivery address
+        - Store address
+        - Customer email
+        - Customer phone number
+- Why: Keep track of price history for analytics, and certificates for changes in origins/suppliers and audit purposes. Other fields are not important for business operations beyond current data.
