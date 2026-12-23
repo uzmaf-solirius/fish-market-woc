@@ -7,3 +7,5 @@ pandas>=2.2
 deltalake>=0.20
 requests>=2.31
 tenacity>=8.2
+boto3>=1.42.0
+python-dotenv>=1.2.0
