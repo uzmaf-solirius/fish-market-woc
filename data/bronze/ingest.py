@@ -194,7 +194,7 @@ def main():
         watermark = get_watermark()
         reviews_url = f"{API_BASE_URL}/reviews"
         if watermark:
-        reviews_url += f"?since={watermark}"
+            reviews_url += f"?since={watermark}"
 
         all_reviews = []
         page = 1
